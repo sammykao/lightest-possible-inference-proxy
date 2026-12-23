@@ -1,0 +1,2 @@
+# Machine-code lower bound
+Linux x86-64 only. `as --64 exit.S -o /tmp/micro.o && ld -s -o /tmp/micro /tmp/micro.o && wc -c /tmp/micro && /usr/bin/time -v /tmp/micro`. This is an exit-only ELF, not an inference proxy; it measures executable format overhead, not TLS or networking. Next compare an equivalent mock-only streaming server. Never use handwritten crypto or unsafe application code in the production transport.
